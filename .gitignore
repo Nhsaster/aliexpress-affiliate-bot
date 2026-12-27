@@ -1,0 +1,39 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python / uv / Node / Bot-Hosting.net
+.venv/
+venv/
+env/
+.local/
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Runtime data & logs
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+logs/
+*.log
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
